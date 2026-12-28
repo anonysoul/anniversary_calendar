@@ -1,0 +1,74 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Anniversary & Birthday Calendar",
+        "description": "Configure basic sensor settings and reminder script.",
+        "data": {
+          "name": "Sensor name",
+          "notify_script_name": "Notification script name (leave empty to disable)",
+          "notify_times": "Notification times (comma-separated, e.g. 09:00:00,18:00:00)",
+          "show_detail": "Include structured data attribute"
+        }
+      },
+      "anniversary": {
+        "title": "Anniversary & Birthday Settings",
+        "description": "Configure solar/lunar anniversaries and exact-timestamp timers.",
+        "data": {
+          "solar_anniversary": "Solar anniversaries (MMDD or YYYYMMDD -> [names])",
+          "lunar_anniversary": "Lunar anniversaries (MMDD or YYYYMMDD -> [names])",
+          "calculate_age": "Exact-timestamp anniversaries ([{date, name}])"
+        }
+      },
+      "notify": {
+        "title": "Notification Rules",
+        "description": "Configure how many days in advance to notify for each date.",
+        "data": {
+          "notify_principles": "Notification rules (e.g. '14|7|1|0': [{date, solar}])"
+        }
+      }
+    },
+    "error": {
+      "invalid_notify_times": "Invalid time format; use comma-separated HH:MM:SS values",
+      "invalid_anniversary": "Invalid anniversary format; keys must be MMDD or YYYYMMDD with a list of names",
+      "invalid_calculate_age": "Invalid calculate_age format; expected list of {date: 'YYYY-MM-DD HH:MM:SS', name}",
+      "invalid_notify_principles": "Invalid notification rules format"
+    },
+    "abort": {
+      "already_configured": "This sensor is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Basic Settings",
+        "data": {
+          "name": "Sensor name",
+          "notify_script_name": "Notification script name",
+          "notify_times": "Notification times (comma-separated)",
+          "show_detail": "Show detailed data attributes"
+        }
+      },
+      "anniversary": {
+        "title": "Anniversary Settings",
+        "data": {
+          "solar_anniversary": "Solar anniversaries",
+          "lunar_anniversary": "Lunar anniversaries",
+          "calculate_age": "Exact-timestamp anniversaries"
+        }
+      },
+      "notify": {
+        "title": "Notification Rules",
+        "data": {
+          "notify_principles": "Notification rules"
+        }
+      }
+    },
+    "error": {
+      "invalid_notify_times": "Invalid time format; use comma-separated HH:MM:SS values",
+      "invalid_anniversary": "Invalid anniversary format; keys must be MMDD or YYYYMMDD with a list of names",
+      "invalid_calculate_age": "Invalid calculate_age format; expected list of {date: 'YYYY-MM-DD HH:MM:SS', name}",
+      "invalid_notify_principles": "Invalid notification rules format"
+    }
+  }
+}

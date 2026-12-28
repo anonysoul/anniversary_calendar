@@ -1,3 +1,5 @@
-*.pyc
+__pycache__/
+*.py[cod]
 *.db
-holiday.json
+.pytest_cache/
+.venv/
